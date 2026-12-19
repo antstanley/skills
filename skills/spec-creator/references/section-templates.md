@@ -322,6 +322,16 @@ from its [page template](../../design-guidelines/references/page-template.md).
 Package differences use `NN-design.md` or an existing equivalent with a Read first link.
 Adopted policy, observed implementation, and existing enforcement remain distinct.
 
+## Mobile design guidelines (global)
+
+The `mobile-design-guidelines.md` page is authored by the companion
+[mobile-design-guidelines skill](../../mobile-design-guidelines/SKILL.md). It tailors a
+generic [mobile baseline](../../mobile-design-guidelines/references/baseline.md) to the
+project and produces the page from its
+[page template](../../mobile-design-guidelines/references/page-template.md). The page
+opens with a Read first link to `design-guidelines.md`, which governs on overlap.
+Package differences use `NN-mobile-design.md` or an existing equivalent.
+
 ## Development guidelines (global)
 
 The `development-guidelines.md` page is **not templated here.** It is authored by the companion

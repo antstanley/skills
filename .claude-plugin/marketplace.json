@@ -17,7 +17,7 @@
     {
       "name": "spec-creator",
       "source": "./plugins/spec-creator",
-      "description": "Create or expand formal design specifications for an app, package, or codebase \u2014 numbered, layered, cross-linked markdown that defines what exists in the current branch. Includes development guidelines and design guidelines with greenfield discovery and existing-project adoption. Head of the spec-creator \u2192 spec-planner \u2192 spec-builder pipeline; its specs feed spec-planner.",
+      "description": "Create or expand formal design specifications for an app, package, or codebase \u2014 numbered, layered, cross-linked markdown that defines what exists in the current branch. Includes development guidelines, design guidelines with greenfield discovery and existing-project adoption, and mobile design guidelines tailored from a mobile-first baseline. Head of the spec-creator \u2192 spec-planner \u2192 spec-builder pipeline; its specs feed spec-planner.",
       "category": "development",
       "homepage": "https://github.com/antstanley/skills"
     },
