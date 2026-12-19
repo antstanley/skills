@@ -75,7 +75,8 @@ Five phases, sequential. The value of a plan comes from understanding the spec a
 2. **Establish the definition-of-done baseline.** Find the repo's development guidelines — `.specs/development-guidelines.md` (the page the `development-guidelines` skill produces) is the first choice; its `Definition of done` and `Limits and bounds` sections set the per-task bar. If absent, fall back to repo signals (`CONTRIBUTING.md`, CI config, test setup) and, failing that, **ask the user** what "done" means for a task here. Record the source in the plan's header note. For UI work, also read
    `.specs/design-guidelines.md` §Design definition of done and applicable package design
    deltas, and, for surfaces used on phones and tablets, `.specs/mobile-design-guidelines.md`
-   §Mobile definition of done and its package deltas. Record these as a scoped design baseline: name which tasks inherit it, reference
+   §Mobile definition of done and its package deltas. Record these as a scoped design
+   baseline: name which tasks inherit it, reference
    the relevant rules in their `Implements`, and translate them into observable acceptance
    and evidence requirements. Separate adopted policy from already-implemented behavior.
    Missing visual evidence must become a verification requirement, not an assumed pass.

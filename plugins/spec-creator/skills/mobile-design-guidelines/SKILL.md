@@ -1,6 +1,6 @@
 ---
 name: mobile-design-guidelines
-description: Add mobile design guidelines to a canonical spec set — mobile-first layout, breakpoints, touch targets, navigation, calls to action, forms, performance, and mobile acceptance testing for web pages and web apps used on phones and tablets. Use for "add mobile design guidelines", "make the spec mobile-first", "mobile guidelines for the spec", or when spec-creator includes a mobile-design-guidelines page. Tailors a generic baseline to the project, producing .specs/mobile-design-guidelines.md or a thin per-package delta. Defers to design-guidelines where they overlap. Does not implement or redesign the UI.
+description: Add mobile design guidelines to a canonical spec set — mobile-first layout, breakpoints, touch targets, navigation, calls to action, forms, performance, and mobile acceptance testing for web pages and web apps used on phones and tablets. Use for "add mobile design guidelines", "make the spec mobile-first", "mobile guidelines for the spec", "responsive design rules for phones", "record mobile acceptance evidence", or when spec-creator includes a mobile-design-guidelines page. Tailors a generic baseline to the project, producing .specs/mobile-design-guidelines.md or a thin per-package delta. Defers to design-guidelines where they overlap. Does not implement or redesign the UI.
 ---
 
 # Mobile Design Guidelines
@@ -49,10 +49,20 @@ workflow; writing mobile guidelines does not implement them.
 | Surface | Action |
 |---|---|
 | Web pages or web apps used on phones or tablets | Write or update the mobile page |
-| Web surfaces confirmed as desktop-only (for example, an internal console) | Skip; record the reason as a Decision in design-guidelines or the package overview |
+| One package confirmed as desktop-only (for example, an internal console) | Skip that package; record the reason as a Decision in its package overview or design delta, never in a global page |
+| A whole product confirmed as desktop-only | Skip; the reason belongs in design-guidelines' closing Decisions, which that skill or spec-creator records |
 | Backend-only library or service | Skip; do not ask mobile questions |
-| Native iOS or Android apps | The baseline is web-specific. Mobile concerns belong in design-guidelines with platform guidance. Write this page only if explicitly asked, keep platform-neutral rules, and verify platform values from official sources |
+| Native iOS or Android apps | The baseline is web-specific. First explain that and that native mobile concerns belong in design-guidelines with platform guidance. Write this page only if the user still wants it after that explanation; keep platform-neutral rules, drop web-only rules (one URL, breakpoints, search visibility), and verify platform values from official sources |
 | Hybrid app with web content in a native shell | Apply web rules to the web content; native chrome follows platform guidance |
+
+### Evidence-only requests
+
+For "record mobile evidence" or "capture mobile acceptance results", use
+[the design evidence record](../design-guidelines/references/evidence-template.md) against
+the adopted `Mobile definition of done` and applicable package deltas. Record device or
+emulator, orientation, and network profile in its environment table. Do not rerun
+tailoring or rewrite the canonical page. Design drift reviews belong to
+[spec-reviewer](../spec-reviewer/SKILL.md).
 
 ## Workflow
 
@@ -115,12 +125,13 @@ standard Status/Date/Owner/Scope header and closing Assumptions/Decisions/Open q
   not and visual surfaces are in scope, say so in Open questions; when invoked by
   spec-creator, design-guidelines runs first.
 - State rules as observable consequences a builder can check: "the page never scrolls
-  sideways at 360 CSS px", not "mobile-friendly layout".
+  sideways at any width down to 320 CSS px", not "mobile-friendly layout".
 - Record breakpoints by the project's actual names and values, linking the authoritative
   configuration. For greenfield projects with no settled system, the baseline proposes
   the Tailwind CSS defaults; adopted only once confirmed or delegated.
 - Distinguish standard accessibility criteria from stronger project policy. The baseline's
-  44 × 44 CSS px target exceeds WCAG 2.2 Target Size (Minimum) at Level AA (24 × 24 CSS px);
+  44 × 44 CSS px target exceeds WCAG 2.2 Target Size (Minimum) at Level AA (24 × 24 CSS px,
+  with spacing and other exceptions) and matches Target Size (Enhanced) at Level AAA;
   record it as a project policy, not as an AA requirement.
 - Keep search-visibility rules only for public, indexed pages. Keep calls-to-action and
   persistent action bar rules only where the surface has such actions.
@@ -156,9 +167,11 @@ requested acceptance capture. Planned automation goes in Open questions.
 ### 5 — Cross-link and hand off
 
 When invoked independently, update `.specs/README.md` to index the global page and any
-package delta, and add a link from design-guidelines' context table when that page exists.
-Preserve dependency direction: package pages link to globals; global pages never depend
-on package pages. Verify relative links from their actual file locations.
+package delta. In either mode, when design-guidelines exists, add a one-line pointer to
+the mobile page in its Adaptation and accessibility section (or equivalent), without
+moving any design-guidelines rule. Preserve dependency direction: package pages link to
+globals; global pages never depend on package pages. Verify relative links from their
+actual file locations.
 
 When invoked by spec-creator, reuse its scope, owner, date, and discovery answers, and
 return the page paths, adopted decisions, unresolved questions, and gaps to its Phase 4

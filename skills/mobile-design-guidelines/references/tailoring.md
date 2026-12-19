@@ -28,7 +28,7 @@ viewport meta tag, or breakpoint configuration is evidence of existing decisions
 | Contrast and accessibility | The adopted target and level in design-guidelines | WCAG 2.2 Level AA, recommended and confirmed through design-guidelines' accessibility rules |
 | Navigation | Site depth, catalogue size, existing header and menu components | Short menu; key pages within two levels; key actions outside the hidden menu |
 | Calls to action | Whether the surface has conversion actions (marketing, commerce, booking) or task actions (operational apps) | One primary action per view; a persistent bar only for actions needed throughout long pages |
-| Touch targets | An existing project rule or component-library minimum | 44 × 44 CSS px, recorded as project policy stronger than WCAG 2.2 AA's 24 × 24 CSS px |
+| Touch targets | An existing project rule or component-library minimum | 44 × 44 CSS px, recorded as project policy: stronger than WCAG 2.2 Target Size (Minimum) at AA (24 × 24 CSS px, with exceptions) and equal to Target Size (Enhanced) at AAA |
 | Forms | Existing form components and validation conventions in design-guidelines | Short forms, large labelled fields, tested by tap, scroll, and rotation |
 | Pop-ups | Legally required consent or age gates; existing dialog conventions | Avoid; use in-line messages or non-blocking banners. A required consent prompt is a recorded exception, not a violation |
 | Motion | Motion policy in design-guidelines | Static replacements for parallax and heavy scroll effects on mobile |
@@ -94,8 +94,9 @@ adopted target includes them; verify thresholds, levels, and exceptions against 
 | Layout works in both orientations | 1.3.4 Orientation (AA) |
 | Tap target size and spacing | 2.5.8 Target Size (Minimum) (AA); 2.5.5 Target Size (Enhanced) (AAA) |
 | Gestures have simple alternatives | 2.5.1 Pointer Gestures (A); 2.5.7 Dragging Movements (AA) |
-| Nothing depends on hover | 1.4.13 Content on Hover or Focus (AA) |
-| Sticky headers and action bars do not hide focused content | 2.4.11 Focus Not Obscured (Minimum) (AA) |
+| Content revealed on hover or focus is dismissible, hoverable, and persistent | 1.4.13 Content on Hover or Focus (AA) |
+| Nothing depends on hover | No single criterion: keyboard access is 2.1.1 Keyboard (A); reachability by tap is project policy |
+| Sticky headers and action bars never entirely hide the focused component | 2.4.11 Focus Not Obscured (Minimum) (AA); no part hidden is 2.4.12 Focus Not Obscured (Enhanced) (AAA) |
 
 These criteria support the mobile rules; they are not the whole standard. Accessibility
 target, scope, and conformance language follow design-guidelines' accessibility reference.

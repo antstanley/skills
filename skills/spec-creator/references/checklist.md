@@ -26,7 +26,7 @@ Run through this list before declaring a spec done. The checklist enforces the *
 
 ## Mobile design guidelines (when applicable)
 
-- [ ] Web surfaces used on phones or tablets have mobile design guidelines, or a recorded reason they are not needed (desktop-only, native, backend-only).
+- [ ] Web surfaces used on phones or tablets have mobile design guidelines. Web surfaces confirmed as desktop-only, and native apps, have a recorded Decision explaining why not; backend-only scope needs none.
 - [ ] The mobile page opens with a Read first link to design-guidelines when it exists and does not restate or silently override its decisions.
 - [ ] Baseline rules were tailored, not pasted: settled project values (breakpoints, text size, target size, budgets) win, departures are Decisions, and inapplicable sections are omitted or marked not applicable with a reason.
 - [ ] Stronger project policies (such as 44 × 44 CSS px targets) are not presented as WCAG minima.

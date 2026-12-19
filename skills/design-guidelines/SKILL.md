@@ -18,8 +18,9 @@ needed to assess implementation. It covers human-facing visual surfaces: website
 product interfaces, native apps, and reading surfaces. Select only relevant topics.
 Mobile detail for web surfaces used on phones and tablets lives on the companion
 [mobile-design-guidelines](../mobile-design-guidelines/SKILL.md) page; this page governs
-where they overlap. A backend-only library does not acquire a visual-design page automatically. If explicitly
-asked for one, clarify the intended surface rather than inventing a brand for the library.
+where they overlap. A backend-only library does not acquire a visual-design page
+automatically. If explicitly asked for one, clarify the intended surface rather than
+inventing a brand for the library.
 
 Distinguish three kinds of statement:
 

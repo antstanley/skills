@@ -136,7 +136,7 @@ Target WCAG 2.2 Level AA.
 - Label every control in a way screen readers can announce.
 - Use scalable text, and keep the layout working when text is enlarged or zoomed.
 - Support keyboard and voice navigation, because not everyone uses touch.
-- Use large, well-spaced touch targets, as described under Touch interaction. The 44 × 44 CSS px rule is stronger than WCAG 2.2 Target Size (Minimum), which requires 24 × 24 CSS px at Level AA; record it as project policy.
+- Use large, well-spaced touch targets, as described under Touch interaction. The 44 × 44 CSS px rule is stronger than WCAG 2.2 Target Size (Minimum), which requires 24 × 24 CSS px at Level AA with exceptions such as spacing, and matches Target Size (Enhanced) at Level AAA; record it as project policy.
 
 ## Search visibility
 

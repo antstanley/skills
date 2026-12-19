@@ -107,7 +107,7 @@ Always include if applicable:
 - An **architecture / package layout** page.
 - A **development guidelines** page.
 - A **design guidelines** page for human-facing visual surfaces; skip automatic creation for backend-only scope. Reuse an existing global page and add only genuine package deltas.
-- A **mobile design guidelines** page for web surfaces used on phones and tablets; skip it for backend-only scope, confirmed desktop-only surfaces, and native apps (whose mobile concerns belong in design guidelines).
+- A **mobile design guidelines** page for web surfaces used on phones and tablets; skip it for backend-only scope, confirmed desktop-only surfaces, and native apps (whose mobile concerns belong in design guidelines). Record a desktop-only or native skip as a Decision in design guidelines, or in the package overview when only one package is affected.
 
 For the global layer (`.specs/`), the typical set is:
 - `architecture-principles.md`

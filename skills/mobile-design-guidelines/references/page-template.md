@@ -66,8 +66,9 @@ tooling only after verifying they exist.>
 ## Accessibility on mobile
 
 <Inherited target from design-guidelines and the mobile-relevant criteria (reflow, resize
-text, orientation, target size, pointer gestures, hover/focus content, focus not obscured).
-Separate stronger project policies from standard minima.>
+text, orientation, target size, pointer gestures, hover/focus content, focus not obscured),
+using the criteria table in tailoring.md. Separate stronger project policies from standard
+minima.>
 
 ## Search visibility
 
@@ -132,4 +133,5 @@ This page records the storefront's persistent booking bar and image budget.
 The relative link above is for `.specs/<package>/specs/NN-mobile-design.md`; adjust it
 for other layouts. Include only scoped differences and their rationale. Shared rules stay
 inherited; a local preference does not silently override a global rule. A package
-confirmed as desktop-only records that as a Decision in its delta or overview.
+confirmed as desktop-only records that as a Decision in its package overview or design
+delta, not in a global page.

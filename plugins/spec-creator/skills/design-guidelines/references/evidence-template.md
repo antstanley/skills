@@ -7,11 +7,12 @@ artifact layout. With a plan, keep the record beside its task/review artifacts; 
 use `.specs/reviews/YYYY-MM-DD-<scope>-design-evidence.md`. Choose an unused descriptive
 name and link it from the task or review. Do not overwrite historical results.
 
-Resolve global design guidelines and applicable package deltas before selecting checks.
-Each row links to its exact requirement and records a route/screen, state, expected
-behavior and evidence. Keep source inspection, rendered appearance, keyboard interaction,
-and assistive-technology results separate when they prove different things. Reuse shared
-environment details by ID rather than copying them into every row.
+Resolve global design guidelines, mobile design guidelines when present, and applicable
+package deltas before selecting checks. Each row links to its exact requirement and
+records a route/screen, state, expected behavior and evidence. Keep source inspection,
+rendered appearance, keyboard interaction, and assistive-technology results separate
+when they prove different things. Reuse shared environment details by ID rather than
+copying them into every row.
 
 A revision alone is insufficient when testing a dirty tree: record relevant changed paths
 and content hashes or a saved patch. Record the tested build, not merely the checkout at
@@ -41,9 +42,9 @@ Adapt this skeleton, removing placeholders. Do not invent evidence to fill a fie
 
 ## Environments
 
-| ID | Browser/platform | Viewport, zoom/text size | Theme/motion | Assistive technology | Tools |
-|---|---|---|---|---|---|
-| E1 | <name/version, OS; device or emulation> | <actual values> | <actual preferences> | <name/version or not used/unavailable> | <actual command/version or manual method> |
+| ID | Browser/platform | Viewport, orientation, zoom/text size | Network profile | Theme/motion | Assistive technology | Tools |
+|---|---|---|---|---|---|---|
+| E1 | <name/version, OS; real device or emulation> | <actual values> | <throttling profile, or not relevant> | <actual preferences> | <name/version or not used/unavailable> | <actual command/version or manual method> |
 
 ## Results
 
