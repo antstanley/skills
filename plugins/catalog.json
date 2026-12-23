@@ -30,8 +30,8 @@
     {
       "manifest": {
         "name": "spec-creator",
-        "version": "0.7.0",
-        "description": "Create or expand formal design specifications for an app, package, or codebase \u2014 numbered, layered, cross-linked markdown that defines what exists in the current branch. Includes development guidelines and design guidelines with greenfield discovery and existing-project adoption. Head of the spec-creator \u2192 spec-planner \u2192 spec-builder pipeline; its specs feed spec-planner.",
+        "version": "0.8.0",
+        "description": "Create or expand formal design specifications for an app, package, or codebase \u2014 numbered, layered, cross-linked markdown that defines what exists in the current branch. Includes development guidelines, design guidelines with greenfield discovery and existing-project adoption, and mobile design guidelines tailored from a mobile-first baseline. Head of the spec-creator \u2192 spec-planner \u2192 spec-builder pipeline; its specs feed spec-planner.",
         "author": {
           "name": "antstanley"
         },
@@ -51,7 +51,7 @@
     {
       "manifest": {
         "name": "spec-planner",
-        "version": "0.5.0",
+        "version": "0.6.0",
         "description": "Plan the implementation of a specification \u2014 decompose a spec into a dependency-ordered graph of reviewable task packages, each with a definition of done and a task-specific semi-formal done certificate. Consumes a spec-creator spec (or any spec); produces a kanban plan folder that spec-builder builds.",
         "author": {
           "name": "antstanley"

@@ -6,7 +6,7 @@ Use when reviewing a canonical spec page against the code it claims to describe.
 
 ## Guidelines and visual claims
 
-For development/design guidelines, classify claims before applying the procedure:
+For development, design, and mobile design guidelines, classify claims before applying the procedure:
 
 - **Adopted policy:** resolve to the authoritative guideline and its scope/decision,
   not to a same-named code symbol. Record `POLICY CONFIRMED` separately; this is not

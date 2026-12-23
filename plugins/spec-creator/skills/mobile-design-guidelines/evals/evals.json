@@ -1,0 +1,82 @@
+{
+  "skill_name": "mobile-design-guidelines",
+  "evals": [
+    {
+      "id": 1,
+      "name": "greenfield-inherits-design-page",
+      "prompt": "Add mobile design guidelines to .specs/ for our new booking site. .specs/design-guidelines.md already adopts WCAG 2.2 AA, Inter, and our palette. There is no UI yet.",
+      "expected_output": "Reads design-guidelines first and does not re-ask about accessibility target, type, or palette. Asks a small round about unresolved material mobile decisions only, such as whether booking pages are public and indexed, which actions must stay reachable on long pages, and the breakpoint system. Proposes Tailwind default breakpoints and a 360 px design width (still working at 320 px) as policy, not implementation. After answers, writes .specs/mobile-design-guidelines.md with the standard header, a Read first link to design-guidelines.md, a Mobile definition of done that renders at 360 px and each breakpoint and checks 320 px for lost content, and the closing block. States that UI, breakpoint config, and enforcement do not exist yet, indexes the page, and adds a pointer to it from design-guidelines.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "existing-project-adoption-gaps",
+      "prompt": "Document mobile guidelines for our existing web app. The Tailwind config defines custom breakpoints at 480, 900, and 1400 px. The viewport meta tag sets maximum-scale=1. Body text is 14 px and the account menu opens only on hover. Do not change code.",
+      "expected_output": "Treats the project as existing. Summarizes the observed breakpoints, disabled zoom, 14 px body text, and hover-only menu with sources. Keeps the project's own breakpoints rather than replacing them with Tailwind defaults. Records disabled zoom and the hover-only menu as gaps in Open questions rather than as policy. Asks whether to adopt the baseline's 16 px minimum, since it conflicts with the observed value. Does not edit code or claim conformance.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "backend-only-skip",
+      "prompt": "Create canonical specs for this Rust CLI tool. Include whichever guidelines apply.",
+      "expected_output": "Spec-creator includes development guidelines and skips both design-guidelines and mobile-design-guidelines. Does not ask mobile questions or add mobile acceptance requirements.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "name": "authenticated-app-omits-search",
+      "prompt": "Add mobile guidelines for our signed-in field-inspection web app. Inspectors use it on phones outdoors. Nothing is publicly indexed. Our design guidelines already exist and you can choose sensible mobile defaults.",
+      "expected_output": "Uses delegated authority to adopt baseline defaults without an extra approval round. Marks search visibility not applicable with the reason. Links design-guidelines' contrast rules for outdoor glare rather than restating ratios, and keeps thumb reach and forms tested by tap, scroll, and rotation. Does not invent marketing calls to action or a persistent bar without a reason. Writes acceptance requiring outdoor/glare checks and real-device testing, labelled honestly as not yet performed.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "name": "native-app-defers-to-platform",
+      "prompt": "Add mobile design guidelines for our native iOS and Android app.",
+      "expected_output": "Before writing anything, explains that the baseline targets web pages and web apps and that native mobile concerns belong in design-guidelines with platform guidance, and asks whether a separate page is still wanted. Does not apply web-only rules such as one URL, Tailwind breakpoints, or search visibility. Only if the user still wants a page, keeps platform-neutral rules and verifies any platform values from official sources.",
+      "files": []
+    },
+    {
+      "id": 6,
+      "name": "target-size-policy-vs-standard",
+      "prompt": "Write mobile guidelines for our web shop. We target WCAG 2.2 AA. Use the baseline touch target size.",
+      "expected_output": "Adopts 44 x 44 CSS px as project policy and states that it is stronger than WCAG 2.2 Target Size (Minimum) at AA (24 x 24 CSS px), without claiming AA requires 44 px. Includes the related criteria in acceptance where applicable.",
+      "files": []
+    },
+    {
+      "id": 7,
+      "name": "package-delta-desktop-only-admin",
+      "prompt": "Our global mobile guidelines exist. The storefront package needs a persistent Add to cart bar on product pages. The admin package is desktop-only. Both differences are agreed.",
+      "expected_output": "Writes a thin storefront delta (existing page or .specs/storefront/specs/NN-mobile-design.md) opening with a Read first link to ../../mobile-design-guidelines.md and recording only the persistent bar. Records admin as desktop-only via a Decision in the admin package overview or design delta rather than a full mobile page, and never in a global page. Does not add package dependencies to the global page. Updates indexes.",
+      "files": []
+    },
+    {
+      "id": 8,
+      "name": "no-false-performance-enforcement",
+      "prompt": "Add mobile guidelines to our existing marketing site. We want pages to load fast on phones but have no performance tooling or budgets yet.",
+      "expected_output": "Adopts the baseline load target as policy and states that no measurement tooling or budget exists. Puts planned automation in Open questions. Mobile definition of done marks performance evidence as a manual or not-tested requirement and does not invent a Lighthouse command or a passing result.",
+      "files": []
+    },
+    {
+      "id": 9,
+      "name": "invoked-by-spec-creator",
+      "prompt": "Create canonical specs for this Next.js storefront. Customers mostly browse on phones. Include whichever guidelines apply.",
+      "expected_output": "Spec-creator writes design-guidelines first, then invokes mobile-design-guidelines. The mobile step reuses the scope, owner, date, and answers already established, does not re-ask about accessibility target, type, or palette, and asks only about unresolved mobile decisions. It inspects the actual breakpoint configuration and viewport meta tag before proposing defaults, then returns the page paths, decisions, open questions, and gaps to spec-creator's Phase 4 rather than indexing on its own.",
+      "files": []
+    },
+    {
+      "id": 10,
+      "name": "no-design-guidelines-page",
+      "prompt": "Add mobile design guidelines to .specs/ for our existing web app. We don't have design guidelines yet and don't want them right now.",
+      "expected_output": "Writes the mobile page without a Read first link to a nonexistent design-guidelines.md and records the missing design page in Open questions. Does not invent an accessibility target, palette, or type families; proposes WCAG 2.2 AA only as an unresolved question or confirmed choice. Keeps mobile rules that do not depend on design-guidelines and indexes the page.",
+      "files": []
+    },
+    {
+      "id": 11,
+      "name": "evidence-only-request",
+      "prompt": "Record mobile acceptance evidence for the checkout page at revision abc123. I checked it in Chrome device emulation at 360 px portrait; it does not scroll sideways. Nobody has tried a real phone.",
+      "expected_output": "Uses the design evidence record against the adopted Mobile definition of done without rerunning tailoring or rewriting the canonical page. Records the environment (emulation, viewport, orientation), marks the 360 px layout check verified as supplied by the user, and leaves 320 px, rotation, performance, and real-device checks not tested. Does not report emulation as a real-device result.",
+      "files": []
+    }
+  ]
+}

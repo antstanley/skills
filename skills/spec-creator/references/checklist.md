@@ -24,6 +24,14 @@ Run through this list before declaring a spec done. The checklist enforces the *
 - [ ] Accessibility target and scope are confirmed or explicitly unsettled; standard criteria and stronger project policies are distinguished.
 - [ ] Accessibility acceptance names applicable journeys and evidence; verified, failed, not tested, and reasoned not-applicable results do not imply wider conformance. Known barriers remain explicit, including approved deferrals.
 
+## Mobile design guidelines (when applicable)
+
+- [ ] Web surfaces used on phones or tablets have mobile design guidelines. Web surfaces confirmed as desktop-only, and native apps, have a recorded Decision explaining why not; backend-only scope needs none.
+- [ ] The mobile page opens with a Read first link to design-guidelines when it exists and does not restate or silently override its decisions.
+- [ ] Baseline rules were tailored, not pasted: settled project values (breakpoints, text size, target size, budgets) win, departures are Decisions, and inapplicable sections are omitted or marked not applicable with a reason.
+- [ ] Stronger project policies (such as 44 × 44 CSS px targets) are not presented as WCAG minima.
+- [ ] `Mobile definition of done` names surfaces, widths, devices or emulators, and network profiles; emulation is not reported as a real-device result, and missing evidence is not reported as passing.
+
 ## File structure
 
 - [ ] Per-package spec files are numbered `NN-name.md` (two-digit prefix, kebab-case suffix).
@@ -92,7 +100,7 @@ Run through this list before declaring a spec done. The checklist enforces the *
 
 ## Length and rhythm
 
-- [ ] Each spec file is roughly 100–300 lines (architecture-principles, development-guidelines, and design-guidelines may exceed this).
+- [ ] Each spec file is roughly 100–300 lines (architecture-principles, development-guidelines, design-guidelines, and mobile-design-guidelines may exceed this).
 - [ ] No paragraph longer than ~4 sentences (split or convert to a list).
 - [ ] Tables for any list with parallel structure (routes, fields, tokens).
 - [ ] ASCII diagrams for shapes (system, state machines, dependency graphs).

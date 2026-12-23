@@ -8,7 +8,8 @@ observed deviations as policy, or overwrite the canonical guidelines as a side e
 
 ## Establish the comparison
 
-Read the current global design guidelines, applicable package deltas and their decisions.
+Read the current global design guidelines, mobile design guidelines when present,
+applicable package deltas and their decisions.
 Resolve inheritance before judging a local difference: an adopted compact admin layout
 need not match an expressive marketing page. A package cannot silently weaken shared
 accessibility commitments; an unresolved contradiction is a policy concern.

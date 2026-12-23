@@ -128,7 +128,7 @@ def test_flat_install_keeps_security_resources_runnable(
         text=True,
     )
     installed = tmp_path / ".agents/skills"
-    assert len(list(installed.glob("*/SKILL.md"))) == 24
+    assert len(list(installed.glob("*/SKILL.md"))) == 25
     bundle = installed / ".security-plugin"
     assert bundle.is_symlink() == (mode == "--symlink")
     result = subprocess.run(

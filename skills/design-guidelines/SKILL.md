@@ -16,8 +16,11 @@ spec set. Run inline on the session model.
 The page records adopted visual and interaction rules, their sources, and the evidence
 needed to assess implementation. It covers human-facing visual surfaces: websites,
 product interfaces, native apps, and reading surfaces. Select only relevant topics.
-A backend-only library does not acquire a visual-design page automatically. If explicitly
-asked for one, clarify the intended surface rather than inventing a brand for the library.
+Mobile detail for web surfaces used on phones and tablets lives on the companion
+[mobile-design-guidelines](../mobile-design-guidelines/SKILL.md) page; this page governs
+where they overlap. A backend-only library does not acquire a visual-design page
+automatically. If explicitly asked for one, clarify the intended surface rather than
+inventing a brand for the library.
 
 Distinguish three kinds of statement:
 
